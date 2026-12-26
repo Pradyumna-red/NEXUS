@@ -1,0 +1,1 @@
+Policy content is maintained in `backend/app/rag/policies.py` for the deterministic demo provider. The files listed here are the source manifest used by the knowledge base UI; production ingestion can replace this catalog with Markdown loaders and pgvector embeddings.
